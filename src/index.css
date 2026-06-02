@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #10b981; /* Emerald 500 */
+  --primary-dark: #047857; /* Emerald 700 */
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f3f4f6; /* Gray 100 */
+}
