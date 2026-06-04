@@ -7,6 +7,8 @@ import AdminLayout from './layouts/AdminLayout';
 import AcademicYears from './pages/Admin/AcademicYears';
 import Classes from './pages/Admin/Classes';
 import Students from './pages/Admin/Students';
+import Violations from './pages/Admin/Violations';
+import Counselings from './pages/Admin/Counselings';
 
 function App() {
   return (
@@ -26,6 +28,8 @@ function App() {
           <Route path="academic-years" element={<AcademicYears />} />
           <Route path="classes" element={<Classes />} />
           <Route path="students" element={<Students />} />
+          <Route path="violations" element={<Violations />} />
+          <Route path="counselings" element={<Counselings />} />
         </Route>
 
         {/* Redirect root to login for now */}

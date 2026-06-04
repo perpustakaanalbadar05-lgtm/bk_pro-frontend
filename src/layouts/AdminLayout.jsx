@@ -1,5 +1,5 @@
 import { Outlet, Link, useNavigate, useLocation } from 'react-router-dom';
-import { LayoutDashboard, LogOut, ShieldAlert, Bell, Menu, Calendar, Users, GraduationCap } from 'lucide-react';
+import { LayoutDashboard, LogOut, ShieldAlert, Bell, Menu, Calendar, Users, GraduationCap, AlertOctagon, MessageCircle } from 'lucide-react';
 import api from '../services/api';
 
 const AdminLayout = () => {
@@ -23,6 +23,8 @@ const AdminLayout = () => {
     { name: 'Tahun Ajaran', path: '/admin/academic-years', icon: Calendar },
     { name: 'Manajemen Kelas', path: '/admin/classes', icon: Users },
     { name: 'Manajemen Siswa', path: '/admin/students', icon: GraduationCap },
+    { name: 'Data Pelanggaran', path: '/admin/violations', icon: AlertOctagon },
+    { name: 'Jadwal Konseling', path: '/admin/counselings', icon: MessageCircle },
   ];
 
   return (
